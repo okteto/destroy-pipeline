@@ -9,7 +9,7 @@ Try Okteto for free for 30 days, no credit card required. [Start your 30-day tri
 
 You can use this action to cleanup your CI/CD workflow in [Okteto](https://okteto.com).
 
-[This document](https://okteto.com/docs/tutorials/getting-started-with-pipelines/index.html) has more information on this workflow.
+[This document](https://www.okteto.com/docs/get-started/quickstart/) has more information on this workflow.
 
 ## Inputs
 
